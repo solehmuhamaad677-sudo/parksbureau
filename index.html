@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LSSD | Parks Bureau</title>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="loader-box">
+            <img src="https://cdn-icons-png.flaticon.com/512/1022/1022330.png" alt="Badge">
+            <div class="line-progress"></div>
+            <span>LAGI LOADING, SABAR...</span>
+        </div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <div class="brand">
+                <img src="https://cdn-icons-png.flaticon.com/512/1022/1022330.png" alt="LSSD">
+                <div class="brand-text">
+                    <p class="top">LOS SANTOS COUNTY</p>
+                    <p class="bottom">SHERIFF'S DEPT.</p>
+                </div>
+            </div>
+            
+            <div class="menu-links">
+                <a href="#" class="m-link active" onclick="navTo('home', this)">BERANDA</a>
+                <a href="#" class="m-link" onclick="navTo('about', this)">TENTANG KAMI</a>
+                <a href="#" class="m-link" onclick="navTo('roster', this)">PERSONIL</a>
+                <a href="#" class="join-pill" onclick="toggleModal(true)">PENDAFTARAN</a>
+            </div>
+
+            <div class="nav-status">
+                <span class="dot"></span> EMERGENCY: 911
+            </div>
+        </div>
+    </nav>
+
+    <main id="app-view"></main>
+
+    <footer class="mega-footer">
+        <div class="f-container">
+            <div class="f-col-large">
+                <img src="https://cdn-icons-png.flaticon.com/512/1022/1022330.png" alt="Badge" class="f-logo">
+                <h3>PARKS BUREAU DIVISION</h3>
+                <p class="f-desc">Unit elit di bawah naungan Los Santos County Sheriff's Department yang berdedikasi penuh untuk menjaga keamanan ekosistem, fasilitas rekreasi, dan keselamatan publik di seluruh wilayah hukum San Andreas.</p>
+                <div class="f-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="f-col">
+                <h4>TENTANG KAMI</h4>
+                <ul>
+                    <li><a href="#" onclick="navTo('about', document.querySelectorAll('.m-link')[1])">Sejarah LSSD</a></li>
+                    <li><a href="#">Visi & Misi</a></li>
+                    <li><a href="#">Kode Etik</a></li>
+                    <li><a href="#">Struktur Organisasi</a></li>
+                </ul>
+            </div>
+
+            <div class="f-col">
+                <h4>YURISDIKSI</h4>
+                <ul>
+                    <li><a href="#">Patroli The Farm</a></li>
+                    <li><a href="#">Gunung MountChiliad</a></li>
+                    <li><a href="#">Konservasi Hutan Flint Range</a></li>
+                    <li><a href="#">Keamanan Taman Gleen Park</a></li>
+                </ul>
+            </div>
+
+            <div class="f-col">
+                <h4>HUBUNGI KAMI</h4>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Los Santos, Davis Station - Skate Parks</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>(N/A) LSSD-PARKS</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>https://discord.gg/mEBUvwHj</span>
+                </div>
+                <div class="command-tag">
+                    <p>Sgt. D. Ulmeer & Sgt. M. Issa</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="f-bottom">
+            <div class="f-container">
+                <p>&copy; 2026 LOS SANTOS COUNTY SHERIFF'S DEPARTMENT. PEKERJAAN INI ADALAH BAGIAN DARI LAYANAN PUBLIK RESMI.</p>
+                <div class="f-legal">
+                    <a href="#">Kebijakan Privasi</a>
+                    <a href="#">Syarat & Ketentuan</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal-blur">
+        <div class="modal-card">
+            <i class="fab fa-discord"></i>
+            <h3>PUSAT REKRUTMEN</h3>
+            <p>Ingin menjadi bagian dari penegak hukum terbaik di San Andreas? Bergabunglah dengan server koordinasi kami di Discord.</p>
+            <div class="req-list">
+            </div>
+            <a href="https://discord.gg/Hc3E76UX" class="btn-go">HUBUNGKAN DISCORD</a>
+            <button class="btn-close" onclick="toggleModal(false)">KEMBALI</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
